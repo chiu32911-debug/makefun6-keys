@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-# Council drafts converged on the latch test: guilty, specific, warm side.
+# Council drafts converged on the latch test; the warm side does the work.
 EXCUSE = (
     "You asked us to test the latch, so we tested it from the warm side, "
     "and honestly, the door has never been more secure."
